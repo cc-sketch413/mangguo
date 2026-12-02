@@ -9,10 +9,10 @@ cover: /img/cover/dhldxn.jpg
 description: 达哈伦的修女
 work_status: ongoing        # ongoing 连载中 / completed 已完结 / hiatus 暂停 / planned 预告
 work_original: 다할렌의 무녀
-work_episodes: 22话 已发布
+work_episodes: 24话 已发布
 ---
 
-{% workhead 漫画 || 连载中 || 회오리감자 || 23话 已发布 || LEZHIN | https://www.lezhin.com/ko/comic/dahallen %}
+{% workhead 漫画 || 连载中 || 회오리감자 || 24话 已发布 || LEZHIN | https://www.lezhin.com/ko/comic/dahallen %}
 
 ## 作品简介
 
@@ -35,14 +35,14 @@ work_episodes: 22话 已发布
 
 ## 下载
 
-{% dlbox 最新话（23话） %}
-{% dl UC || https://drive.uc.cn/s/dd870d6a6cf24 || 提取码：hyYp %}
-{% dl 备份百度 || https://pan.baidu.com/s/1yIl0W-9KLosYk2z4QOW4Mg  || 提取码：ieha %}
+{% dlbox 最新话（24话） %}
+{% dl UC || https://drive.uc.cn/s/1e77e6a61b224 || 提取码：qe38 %}
+{% dl 备份百度 || https://pan.baidu.com/s/1HouKCKnUaLxkjNQgJXn_Dg  || 提取码：bbhd %}
 {% enddlbox %}
 
 ## 更新记录
 
-- 2026-11-18 23话更新
+- 2026-12-02 24话更新
 - 2026-09-18 作品页上线
 
 <!--
