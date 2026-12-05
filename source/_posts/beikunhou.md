@@ -9,10 +9,10 @@ cover: /img/cover/beikunhou.jpg
 description: 被困后，与魔物的那些事
 work_status: ongoing        # ongoing 连载中 / completed 已完结 / hiatus 暂停 / planned 预告
 work_original: 마물들과 던전에 갇혔다
-work_episodes: 19-20 已发布
+work_episodes: 22 已发布
 ---
 
-{% workhead 漫画 || 连载中 || 콘티메이커，시제트 || 19-20 已发布 || LEZHIN | https://www.lezhin.com/ko/comic/dungeon_with_monsters %}
+{% workhead 漫画 || 连载中 || 콘티메이커，시제트 || 22 已发布 || LEZHIN | https://www.lezhin.com/ko/comic/dungeon_with_monsters %}
 
 ## 作品简介
 
@@ -56,9 +56,9 @@ work_episodes: 19-20 已发布
 
 ## 下载
 
-{% dlbox 最新话（19-20） %}
-{% dl UC || https://drive.uc.cn/s/3497a8374a584 || 提取码：rNCm %}
-{% dl 百度网盘 || https://pan.baidu.com/s/1WtiD-E2C5QNbo7S_Waw3NA || 提取码：eb7p %}
+{% dlbox 最新话（22） %}
+{% dl UC || https://drive.uc.cn/s/e01b09c709d04 || 提取码：7HhS %}
+{% dl 百度网盘 || https://pan.baidu.com/s/17yXpuTU6mJoLokVIX1WJQg || 提取码：i5zm %}
 {% enddlbox %}
 
 {% dlbox 无码版 %}
@@ -72,7 +72,7 @@ work_episodes: 19-20 已发布
 
 ## 更新记录
 
-- 2026-11-21 19-20更新
+- 2026-12-5 22更新
 - 2026-10-26 新增无码版下载
 - 2026-09-18 作品页上线
 
