@@ -141,7 +141,7 @@ novels:
         path: /files/yxyzjdstzjsjxs/番外2-2.epub
         size: 0.5 MB 
 
-   - title: 品鉴竹马也可以吗？
+  - title: 品鉴竹马也可以吗？
     original: 맛있어도 됨? 소꿉친구도?
     author: 미와키
     cover: /img/cover/pinjianzhumayekymaxs.jpg       # 可选，不写就按书名自动生成渐变封面
