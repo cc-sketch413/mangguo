@@ -9,10 +9,10 @@ cover: /img/cover/Love Drugmh.jpg
 description: Love Drug
 work_status: ongoing        # ongoing 连载中 / completed 已完结 / hiatus 暂停 / planned 预告
 work_original: 러브 드러그(Love Drug)
-work_episodes: 08-09 已发布
+work_episodes: 10-11 已发布
 ---
 
-{% workhead 漫画 || 连载中 || 나우，바디바 || 08-09 已发布 || RIDI | https://ridibooks.com/books/5617000049 %}
+{% workhead 漫画 || 连载中 || 나우，바디바 || 10-11 已发布 || RIDI | https://ridibooks.com/books/5617000049 %}
 
 ## 作品简介
 
@@ -59,14 +59,14 @@ work_episodes: 08-09 已发布
 
 ## 下载
 
-{% dlbox 最新话（08-09） %}
-{% dl UC || https://drive.uc.cn/s/d6ac04f5b0404 || 提取码：Z1Vu %}
-{% dl 百度网盘 || https://pan.baidu.com/s/1D9A06G-LGntU8YMjgzFYgQ || 提取码：rc93 %}
+{% dlbox 最新话（10-11） %}
+{% dl UC || https://drive.uc.cn/s/e5b4396290424 || 提取码：13tb %}
+{% dl 百度网盘 || https://pan.baidu.com/s/1lzyjztGuznhggMZuaJv8cQ || 提取码：imne %}
 {% enddlbox %}
 
 ## 更新记录
 
-- 2026-11-2408-09更新
+- 2026-12-07 10-11更新
 - 2026-09-23 作品页上线
 
 <!--
