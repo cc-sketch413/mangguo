@@ -9,10 +9,10 @@ cover: /img/cover/pjqmzmykym.jpg
 description: 品鉴竹马也可以吗？
 work_status: ongoing        # ongoing 连载中 / completed 已完结 / hiatus 暂停 / planned 预告
 work_original: 맛있어도 됨? 소꿉친구도?
-work_episodes: 01话 已发布
+work_episodes: 02-03话 已发布
 ---
 
-{% workhead 漫画 || 连载中 || 다일,유나,미와키 || 01话 已发布 || LEZHIN | https://www.lezhin.com/ko/comic/yummy_friend %}
+{% workhead 漫画 || 连载中 || 다일,유나,미와키 || 02-03话 已发布 || LEZHIN | https://www.lezhin.com/ko/comic/yummy_friend %}
 
 ## 作品简介
 
@@ -36,14 +36,14 @@ work_episodes: 01话 已发布
 
 ## 下载
 
-{% dlbox 最新话（01） %}
-{% dl UC || https://drive.uc.cn/s/bccd59c78e634 || 提取码：ZVKJ %}
-{% dl 百度网盘 || https://pan.baidu.com/s/1jELl7lhDT2UCS1bfxJYaQg || 提取码：rhdj %}
+{% dlbox 最新话（02-03） %}
+{% dl UC || https://drive.uc.cn/s/c73fdd0be2784 || 提取码：xpmX %}
+{% dl 百度网盘 || https://pan.baidu.com/s/1nYwuaiS1lwk3ekuNfSmEag || 提取码：4ed2 %}
 {% enddlbox %}
 
 ## 更新记录
 
-- 2026-12-02 01话更新
+- 2026-12-08 02-03话更新
 - 2026-12-02 作品页上线
 
 <!--
